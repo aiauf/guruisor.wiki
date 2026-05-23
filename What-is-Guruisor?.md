@@ -9,8 +9,8 @@ The update or improvement process of most softwares are blackbox and force-feedi
 
 # 2 Theoretical Framework 
 
-# Rehumanism
+## Rehumanism
 building a user-centric ecosystem, to boost the democratization of self-improvement of softwares.
 
-# 2 Technical foundation
+# 3 Technical foundation
 AI coding fullfils the gaps between idea and programming without the ability or knowledge of coding.
